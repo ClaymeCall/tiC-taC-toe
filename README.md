@@ -97,3 +97,8 @@ For any questions or feedback, please reach out to:
 
 - **Clement Callejon** - [clement.callejon@tutanota.com](mailto:clement.callejon@tutanota.com)
 - GitHub: [ClaymeCall](https://github.com/ClaymeCall/)
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
